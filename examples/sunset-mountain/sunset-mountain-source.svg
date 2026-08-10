@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Sunset mountain source image for the BlockArtLab Litematic example</title>
+  <rect width="512" height="512" fill="#78b7d0"/>
+  <circle cx="356" cy="142" r="72" fill="#ffd166"/>
+  <path d="M0 365 148 184 262 315 344 226 512 392V512H0Z" fill="#253f3a"/>
+  <path d="m83 365 65-181 52 113 62 18 82-89 54 108 114 58v120H0V392Z" fill="#426b50"/>
+  <path d="m148 184 28 61-28-13-27 14Z" fill="#f5f0dc"/>
+  <path d="m344 226 29 59-29-12-27 15Z" fill="#f5f0dc"/>
+  <path d="M0 408c92-38 164-29 247 7 86 38 172 40 265-5v102H0Z" fill="#315f75"/>
+  <path d="M0 443c101-23 168-6 250 20 87 27 166 22 262-9v58H0Z" fill="#24475b"/>
+</svg>
